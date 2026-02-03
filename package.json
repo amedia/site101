@@ -34,7 +34,7 @@
     "@fastify/cors": "11.1.0",
     "@fastify/etag": "6.1.0",
     "convict": "6.2.4",
-    "fastify": "5.6.1"
+    "fastify": "5.7.4"
   },
   "devDependencies": {
     "@amedia/eslint-config": "4.0.7",
