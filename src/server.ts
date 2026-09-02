@@ -27,7 +27,7 @@ async function init() {
   /**
    * Perform a controlled shutdown of your app.
    * This base implementation is very crude - only delaying a couple of seconds,
-   * but this delay alone all but guaranties that any pending requests have been served.
+   * but this delay alone all but guarantees that any pending requests have been served.
    *
    * If you have longer running tasks, you should consider implementing mechanics
    * to wait for them to complete. Or even better; extract them to a cronjob if possible.
