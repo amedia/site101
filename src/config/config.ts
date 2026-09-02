@@ -12,7 +12,7 @@ const environments = ['development', 'production', 'test'];
 
 const config = convict({
   env: {
-    doc: 'Applicaton environments',
+    doc: 'Application environments',
     format: environments,
     default: 'production',
     env: 'NODE_ENV',
@@ -39,7 +39,7 @@ const config = convict({
   },
 
   basePath: {
-    doc: 'The route the application is served on. This is the route the end user access in the browser',
+    doc: 'The route the application is served on. This is the route the end user accesses in the browser',
     format: String,
     default: `/api/${pkg.name}/v1`,
   },
@@ -68,7 +68,7 @@ const config = convict({
 
   // Typically disable grace when developing for faster restarts
   gracefulShutdown: {
-    doc: 'Whether to to wait for the server to complete queued requests before shutting down',
+    doc: 'Whether to wait for the server to complete queued requests before shutting down',
     format: Boolean,
     default: true,
     env: 'GRACEFUL_SHUTDOWN',
